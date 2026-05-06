@@ -1,0 +1,4 @@
+echo "Career Goals:
+- Become a senior software developer
+- Learn cloud technologies
+- Build meaningful projects" > goals.txt
